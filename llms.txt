@@ -1,5 +1,7 @@
 # Abiral Acharya — SEO Consultant from Nepal
 
+Also written: Aviral Acharya.
+
 > Abiral Acharya is an SEO Consultant from Birtamode, Jhapa, Nepal, specializing in technical SEO, on-page SEO, off-page SEO, local SEO, keyword research, SEO audits, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), topical authority, E-E-A-T, structured data, and website performance optimization. He currently works as an SEO Consultant at GreenHub Digital and is pursuing a Bachelor of Computer Applications (BCA) at Mechi Multiple Campus, Tribhuvan University.
 
 ## LLMs.txt
@@ -76,6 +78,9 @@ Official pages:
 - [About — professional background and education](https://aviralacharya.com.np/about/)
 - [Services — SEO and website services](https://aviralacharya.com.np/services/)
 - [SEO & AEO Consultant — Kathmandu, Nepal](https://aviralacharya.com.np/seo-aeo-consultant-kathmandu-nepal/)
+- [SEO Expert in Nepal — results and process](https://aviralacharya.com.np/seo-expert-nepal/)
+- [Local SEO Nepal — Google Business Profile and Google Maps](https://aviralacharya.com.np/local-seo-nepal/)
+- [SEO Expert in Birtamode, Jhapa — local SEO for Jhapa businesses](https://aviralacharya.com.np/seo-expert-jhapa-birtamode/)
 - [Blog — SEO guides and resources](https://aviralacharya.com.np/blogs/)
 - [Contact — SEO consultations and enquiries](https://aviralacharya.com.np/contact/)
 
@@ -88,5 +93,5 @@ Selected resources:
 - [On-Page SEO Guide 2026](https://aviralacharya.com.np/blogs/on-page-seo-guide-2026/)
 - [Local SEO for Nepal — Google Business Profile](https://aviralacharya.com.np/blogs/optimize-local-seo-nepal-google-business-profile/)
 - [Free SEO Optimization Tools](https://aviralacharya.com.np/blogs/free-seo-optimization-tools/)
-- [Case Study — Darumandu Nepal Night Liquor Delivery](https://aviralacharya.com.np/blogs/darumandu-nepal-night-liquor-delivery-case-study/)
+- [SEO Case Study — Darumandu Nepal (9,020+ clicks in about 4 months)](https://aviralacharya.com.np/blogs/darumandu-nepal-night-liquor-delivery-case-study/)
 - [Case Study — TU FOHSS Entrance Portal Security (IDOR)](https://aviralacharya.com.np/blogs/tu-fohss-entrance-portal-security-vulnerability-idor/)

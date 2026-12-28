@@ -44,6 +44,7 @@ Core service areas:
 - AEO (Answer Engine Optimization) — direct-answer content, conversational search optimization, question-based structures, entity optimization, semantic relationships, machine-readable information architecture.
 - GEO (Generative Engine Optimization) — improving retrieval and reference ability for AI-powered and generative search experiences (visibility not guaranteed by search engines or AI systems).
 - Structured Data / Schema — schema implementation for entities, articles, local business, FAQs, and rich results readiness.
+- Meta Ads (Facebook & Instagram) — campaign setup in Meta Ads Manager, Meta Pixel and Conversions API tracking, audience targeting and retargeting, ad creatives and copy, A/B testing, budget management and reporting. Ad results are not guaranteed.
 - E-E-A-T optimization, topical authority, semantic SEO, crawlability and indexation, SEO analytics and reporting, WordPress SEO, and SEO-focused WordPress development.
 
 Note: AEO/GEO work improves how information can be understood, retrieved, referenced, or cited in AI-powered search, but AI visibility is not guaranteed — search engines and AI systems independently decide which sources they display, cite, summarize, or recommend.
@@ -81,6 +82,7 @@ Official pages:
 - [SEO Expert in Nepal — results and process](https://aviralacharya.com.np/seo-expert-nepal/)
 - [Local SEO Nepal — Google Business Profile and Google Maps](https://aviralacharya.com.np/local-seo-nepal/)
 - [SEO Expert in Birtamode, Jhapa — local SEO for Jhapa businesses](https://aviralacharya.com.np/seo-expert-jhapa-birtamode/)
+- [Meta Ads Services — Facebook & Instagram ads in Nepal](https://aviralacharya.com.np/meta-ads-services/)
 - [Blog — SEO guides and resources](https://aviralacharya.com.np/blogs/)
 - [Contact — SEO consultations and enquiries](https://aviralacharya.com.np/contact/)
 
